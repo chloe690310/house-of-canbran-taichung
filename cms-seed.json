@@ -13,9 +13,9 @@
       "status": "上架",
       "series": "Awapuhi Wild Ginger",
       "title": "AWG 豐盈捲髮組",
-      "priceLabel": "組合優惠",
-      "price": "71 折",
-      "original": "",
+      "priceLabel": "優惠價",
+      "price": "$3000",
+      "original": "原價 $4200",
       "tag": "贈洗髮精",
       "image": "assets/offer-awg-volume-curl-clean.png",
       "imageAlt": "AWG 修護油、線條乳霜與極致光洗髮精三件組",
@@ -30,16 +30,16 @@
       "status": "上架",
       "series": "Paul Mitchell",
       "title": "PM 洗護 33.8oz 超值組",
-      "priceLabel": "三款擇一",
-      "price": "任選 1 瓶",
-      "original": "價格洽詢門市",
-      "tag": "可加價購",
+      "priceLabel": "組合優惠價",
+      "price": "$1800",
+      "original": "",
+      "tag": "+$500 加購",
       "image": "assets/offer-pm-liter-value-clean.png",
       "imageAlt": "Paul Mitchell 2 號、1 號與葡薏洗髮精三款任選一瓶，可加價購超柔細順髮凝露",
-      "description": "2 號、1 號或葡薏洗髮精任選一瓶，可加價購超柔細順髮凝露。",
+      "description": "2 號、1 號或葡薏洗髮精任選一瓶，可加 $500 購買超柔細順髮凝露。",
       "points": [
         "洗髮精 33.8oz 任選一瓶",
-        "凝露 5.1oz 加購價洽門市"
+        "凝露 5.1oz 加價購 $500"
       ]
     },
     {
